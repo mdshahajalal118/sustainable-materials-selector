@@ -1,0 +1,30 @@
+# Carbon factors and unit costs used by the ranking.
+#
+# IMPORTANT: these are STARTING VALUES ONLY.
+#   - The carbon factors are approximate cradle-to-gate (A1-A3) figures of the kind
+#     published in the Inventory of Carbon and Energy (ICE) database and in
+#     admixture industry declarations. They have not yet been checked line by line
+#     against a cited edition. Replace them with values from a source you can cite
+#     (an Environmental Product Declaration for the actual product is best).
+#   - The unit costs are illustrative round numbers, not market prices. Replace
+#     them with local supplier prices before drawing any cost conclusion.
+#
+# Units: kg CO2e per kg of material; US dollars per kg of material.
+
+embodied_carbon_kgco2e_per_kg:
+  cement: 0.91            # Portland cement
+  slag: 0.08              # ground granulated blast-furnace slag
+  fly_ash: 0.01
+  water: 0.0003
+  superplasticizer: 1.9
+  coarse_aggregate: 0.005
+  fine_aggregate: 0.005
+
+unit_cost_usd_per_kg:
+  cement: 0.15
+  slag: 0.10
+  fly_ash: 0.06
+  water: 0.002
+  superplasticizer: 2.50
+  coarse_aggregate: 0.025
+  fine_aggregate: 0.020
