@@ -1,0 +1,8 @@
+mix_id,cement,slag,fly_ash,water,superplasticizer,coarse_aggregate,fine_aggregate,age_days
+A_plain_cement,380,0,0,190,0,1000,780,28
+B_30pct_slag,266,114,0,190,4,1000,780,28
+C_50pct_slag,190,190,0,185,6,1000,780,28
+D_25pct_fly_ash,285,0,95,185,5,1000,780,28
+E_slag_and_fly_ash,200,100,90,180,7,980,790,28
+F_low_binder,220,0,60,195,3,1050,820,28
+G_very_high_fly_ash,150,0,260,170,10,950,760,28
