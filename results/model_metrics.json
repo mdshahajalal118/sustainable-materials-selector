@@ -1,0 +1,12 @@
+{
+  "folds": 5,
+  "rows": 1030,
+  "distinct_mixes": 427,
+  "r2": 0.8881045690821492,
+  "mae_mpa": 3.930349868722811,
+  "rmse_mpa": 5.585486681347273,
+  "band_coverage": 0.8495145631067961,
+  "band_target": 0.8,
+  "mean_band_width_mpa": 16.230396491428404,
+  "band_widening_mpa": 2.507
+}
